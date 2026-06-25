@@ -1,0 +1,19 @@
+# Virtual environment
+digit-recognizer/
+.venv/
+venv/
+env/
+
+# Python bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Model files
+*.pkl
+*.keras
+*.h5
+
+# OS generated files
+.DS_Store
+Thumbs.db
